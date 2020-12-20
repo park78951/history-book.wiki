@@ -1,4 +1,4 @@
->프로젝트에 Recoil을 적용하기 위한 지식 공유 (참조: [Recoil 공식사이트](https://recoiljs.org)
+>프로젝트에 Recoil을 적용하기 위한 지식 공유 (참조: [Recoil 공식사이트](https://recoiljs.org))
 
 ## Recoil Version - Recoil 0.1.1
 
