@@ -50,7 +50,7 @@ function Counter() {
 - `selector`는 side effect가 없는 순수 함수로 구성되어 있으며, recoil의 상태를 활용한다.
 - Atom 또는 다른 Selector를 받아 사용한다.
 - Atom과 마찬가지로 고유 key 값으로 구분된다.
-- class의 getter와 setter 처럼, 함수의 내부 로직으로 상태를 변형하여 return하거나 새로운 값을 변형하여 Atom에 저장하는데 주로 사용된다.
+- 함수의 내부 로직으로 상태를 변형하여 return하거나 새로운 값을 변형하여 Atom에 저장하는데 주로 사용된다. (형태가 class의 getter, setter와 유사)
 - 비동기 통신으로 데이터를 fetch 하는데 주로 사용되기도 한다.
 ```
 const myQuery = selector({
