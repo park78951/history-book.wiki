@@ -43,7 +43,7 @@ function Counter() {
   );
 }
 ```
-- atom으로 선언한 상태를 사용하는 API (참조, 재할당 등)는 목적에 따라 다양하다. (`useRecoilValue`, `useSetRecoilState`, `useResetRecoilState`)
+- `atom`으로 선언한 상태를 사용하는 API (참조, 재할당 등)는 목적에 따라 다양하다. (`useRecoilValue`, `useSetRecoilState`, `useResetRecoilState`)
 - Promise가 포함된 상태는 현재 되도록 사용하지 않는 것을 권장한다.
 
 ### Selector
