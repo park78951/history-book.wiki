@@ -86,7 +86,7 @@ Enzyme.configure({ adapter: new Adapter() });
 
 각 테스트마다 어댑터를 설정해야하므로 어댑터를 파일로 설정하고 내보내고 다른 곳에서 사용하는 것이 좋다. 
 
-하지만 React Testing Library에서는 직접 설치할 수 있으며 사용할 수 있다. 이전 기사에서 React Testing Library에서 테스트를 작성하는 단계를 볼 수 있다. 
+하지만 React Testing Library에서는 직접 설치할 수 있으며 사용할 수 있다.
 
 
 
